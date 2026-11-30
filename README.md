@@ -258,7 +258,7 @@
 - [ubugeeei-prod/tynix](https://github.com/ubugeeei-prod/tynix) - tynix (typed-nix) is gradual type system for nix
 - [berberman/nvfetcher](https://github.com/berberman/nvfetcher) - Generate nix sources expr for the latest version of packages
 - [utdemir/nix-tree](https://github.com/utdemir/nix-tree) - Interactively browse dependency graphs of Nix derivations.
-- [gminat/soma](https://github.com/gminat/soma) - ⚗️ | Soma is a general-purpose dependently-typed functional programming language powered by Interaction Nets.
+- [gmntl/soma](https://github.com/gmntl/soma) - ⚗️ | Soma is a general-purpose dependently-typed functional programming language powered by Interaction Nets.
 - [sempruijs/json2nix](https://github.com/sempruijs/json2nix) - A json to nix converterwritten in Haskell
 
 ## Janet 
