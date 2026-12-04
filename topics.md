@@ -142,6 +142,7 @@
 - [shell](#shell)
 - [sql](#sql)
 - [sqlite](#sqlite)
+- [static-site-generator](#static-site-generator)
 - [swift](#swift)
 - [tailwind](#tailwind)
 - [tailwindcss](#tailwindcss)
@@ -1364,7 +1365,6 @@
 - [kristoff-it/ziggy](https://github.com/kristoff-it/ziggy) - A data serialization language for expressing clear API messages, config files, etc.
 - [andrewrk/flag2struct](https://github.com/andrewrk/flag2struct) - simple CLI tool for converting zig source code using flags-style declarations to packed structs
 - [mon/0x40-web](https://github.com/mon/0x40-web) - Pretty images and colours
-- [kristoff-it/zine](https://github.com/kristoff-it/zine) - Fast, Scalable, Flexible Static Site Generator (SSG)
 - [joshuathompson/baton](https://github.com/joshuathompson/baton) - CLI to manage Spotify playback
 - [xeome/riscv-kernel](https://github.com/xeome/riscv-kernel) - riscv toy kernel
 - [cayrac/slormancer-api](https://github.com/cayrac/slormancer-api) - A Slormancer api to parse saves
@@ -1676,6 +1676,10 @@
 ## sqlite 
 
 - [jeiel85/markleaf-android](https://github.com/jeiel85/markleaf-android) - A lightweight, local-first Markdown note app for Android.
+
+## static-site-generator 
+
+- [kristoff-it/zine](https://github.com/kristoff-it/zine) - Fast, Scalable, Flexible Static Site Generator (SSG)
 
 ## swift 
 
