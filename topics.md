@@ -1001,6 +1001,8 @@
 
 ## others 
 
+- [xoreaxeaxeax/asm-hall-of-shame](https://github.com/xoreaxeaxeax/asm-hall-of-shame) - Racing to the bottom of CPU performance
+- [tamasfe/aide](https://github.com/tamasfe/aide) - An API documentation library
 - [thedenisnikulin/cycle](https://github.com/thedenisnikulin/cycle) - 
 - [storytold/wordcraft](https://github.com/storytold/wordcraft) - WordCraft: an open-source, clean-room word processor in pure Rust
 - [psyclyx/nixboy](https://github.com/psyclyx/nixboy) - Game Boy emulator in nix
