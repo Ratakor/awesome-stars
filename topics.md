@@ -187,6 +187,7 @@
 
 ## ai 
 
+- [System64fumo/kappai](https://github.com/System64fumo/kappai) - High performance inference engine
 - [jamiepine/voicebox](https://github.com/jamiepine/voicebox) - The open-source AI voice studio. Clone, dictate, create.
 - [herdrdev/herdr](https://github.com/herdrdev/herdr) - the runtime your coding agents live on
 - [crynta/terax-ai](https://github.com/crynta/terax-ai) - Lightweight (7MB) terminal-first AI-native development environment
@@ -202,6 +203,7 @@
 
 ## android 
 
+- [aabolfazl/adbtop](https://github.com/aabolfazl/adbtop) - Live performance for Android apps, in your terminal and your CI.
 - [jeiel85/markleaf-android](https://github.com/jeiel85/markleaf-android) - A lightweight, local-first Markdown note app for Android.
 - [Iamlooker/Kenko](https://github.com/Iamlooker/Kenko) - A workout journal. Moved to https://codeberg.org/iamlooker/kenko
 - [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) - Morphe app patcher for Android
@@ -343,6 +345,7 @@
 
 ## cli 
 
+- [Vanshika-Rana/kiki](https://github.com/Vanshika-Rana/kiki) - 🦀 Kiki, a tiny pixel crab who explains your Rust compiler errors in plain English
 - [puradox/tinhorn](https://github.com/puradox/tinhorn) - A terminal dice roller: shake the dice, watch em' fly, hear it bounce.
 - [abhixdd/ghgrab](https://github.com/abhixdd/ghgrab) - A simple, pretty terminal tool that lets you browse and download files from GitHub, GitLab, Codeberg, Gitea, and Forgejo without leaving your CLI.
 - [dundee/gdu](https://github.com/dundee/gdu) - Fast disk usage analyzer with console and web interface written in Go
@@ -847,6 +850,7 @@
 
 ## llm 
 
+- [System64fumo/kappai](https://github.com/System64fumo/kappai) - High performance inference engine
 - [cactus-compute/cactus](https://github.com/cactus-compute/cactus) - Sub-50mb agentic, voice and vision intelligence for consumer devices.
 - [rockbenben/subtitle-translator](https://github.com/rockbenben/subtitle-translator) - Translate a whole season of subtitles in one pass — .srt/.ass/.vtt/.lrc, 130+ languages, 28 LLM providers, timing untouched ｜ 整季字幕一次译完，时轴不动，支持 130+ 语言
 - [janhq/jan](https://github.com/janhq/jan) - Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
@@ -1001,6 +1005,7 @@
 
 ## others 
 
+- [ciromattia/kcc](https://github.com/ciromattia/kcc) - KCC (a.k.a. Kindle Comic Converter) is a comic and manga converter for ebook readers.
 - [xoreaxeaxeax/asm-hall-of-shame](https://github.com/xoreaxeaxeax/asm-hall-of-shame) - Racing to the bottom of CPU performance
 - [tamasfe/aide](https://github.com/tamasfe/aide) - An API documentation library
 - [thedenisnikulin/cycle](https://github.com/thedenisnikulin/cycle) - 
@@ -1032,7 +1037,7 @@
 - [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel) - A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.
 - [basarsubasi/simplefitnessapp](https://github.com/basarsubasi/simplefitnessapp) - Repository for FOSS fitness tracking app Simple.
 - [notaclementine/nix-dots](https://github.com/notaclementine/nix-dots) - My personal dendritic NixOS dotfiles, feel free to take all u need.
-- [Darkkal44/Bruteon](https://github.com/Darkkal44/Bruteon) - Underwork~
+- [Darkkal44/Bruteon](https://github.com/Darkkal44/Bruteon) - A neo brutalism inspired quickshell setup
 - [fzakaria/nixpkgs-multiverse](https://github.com/fzakaria/nixpkgs-multiverse) - Any version of any nixpkgs package, from one flake input
 - [keisentraut/age-plugin-sntrup761x25519](https://github.com/keisentraut/age-plugin-sntrup761x25519) - post-quantum safe encryption plugin for age encryption
 - [milieuim/vaultix](https://github.com/milieuim/vaultix) - Secret managing scheme for NixOS
@@ -1430,6 +1435,7 @@
 
 ## pixel-art 
 
+- [Vanshika-Rana/kiki](https://github.com/Vanshika-Rana/kiki) - 🦀 Kiki, a tiny pixel crab who explains your Rust compiler errors in plain English
 - [aseprite/aseprite](https://github.com/aseprite/aseprite) - Animated sprite editor & pixel art tool (Windows, macOS, Linux)
 
 ## powershell 
@@ -1543,6 +1549,7 @@
 
 ## rust 
 
+- [Vanshika-Rana/kiki](https://github.com/Vanshika-Rana/kiki) - 🦀 Kiki, a tiny pixel crab who explains your Rust compiler errors in plain English
 - [puradox/tinhorn](https://github.com/puradox/tinhorn) - A terminal dice roller: shake the dice, watch em' fly, hear it bounce.
 - [Antiz96/oniri](https://github.com/Antiz96/oniri) - A tool that automatically maximizes the only window of a niri workspace (with optional tiling layout mode).
 - [abhixdd/ghgrab](https://github.com/abhixdd/ghgrab) - A simple, pretty terminal tool that lets you browse and download files from GitHub, GitLab, Codeberg, Gitea, and Forgejo without leaving your CLI.
@@ -1703,6 +1710,7 @@
 
 ## terminal 
 
+- [Vanshika-Rana/kiki](https://github.com/Vanshika-Rana/kiki) - 🦀 Kiki, a tiny pixel crab who explains your Rust compiler errors in plain English
 - [thehuglet/germterm](https://github.com/thehuglet/germterm) - A high-performance terminal graphics library.
 - [lmorg/murex](https://github.com/lmorg/murex) - A smarter shell and scripting environment with advanced features designed for usability, safety and productivity (eg smarter DevOps tooling)
 - [HalFrgrd/flyline](https://github.com/HalFrgrd/flyline) - Flyline: a Bash plugin to replace readline for a modern line editing experience: syntax highlighting, agent integration, rich prompts, tooltips, fuzzy history search, and more!
@@ -1769,6 +1777,7 @@
 
 ## tui 
 
+- [Vanshika-Rana/kiki](https://github.com/Vanshika-Rana/kiki) - 🦀 Kiki, a tiny pixel crab who explains your Rust compiler errors in plain English
 - [abhixdd/ghgrab](https://github.com/abhixdd/ghgrab) - A simple, pretty terminal tool that lets you browse and download files from GitHub, GitLab, Codeberg, Gitea, and Forgejo without leaving your CLI.
 - [agavra/tuicr](https://github.com/agavra/tuicr) - a code review TUI with vim keybindings
 - [bahdotsh/feedr](https://github.com/bahdotsh/feedr) - A feature-rich terminal-based RSS/Atom feed reader written in Rust.
