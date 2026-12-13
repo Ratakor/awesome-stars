@@ -1004,6 +1004,7 @@
 
 ## others 
 
+- [grindinggear/poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export) - Exported data for Path of Exile 2's Passive Skill Tree.
 - [lucannez64/darling-lol](https://github.com/lucannez64/darling-lol) - Experimental Darling runtime patches and tools for testing the macOS League client on Linux
 - [crimera/piko](https://github.com/crimera/piko) - morphe patches for twitter and instagram
 - [ciromattia/kcc](https://github.com/ciromattia/kcc) - KCC (a.k.a. Kindle Comic Converter) is a comic and manga converter for ebook readers.
