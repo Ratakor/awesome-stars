@@ -141,7 +141,6 @@
 - [shell](#shell)
 - [sql](#sql)
 - [sqlite](#sqlite)
-- [static-site-generator](#static-site-generator)
 - [swift](#swift)
 - [tailwind](#tailwind)
 - [tailwindcss](#tailwindcss)
@@ -830,6 +829,7 @@
 - [DevToys-app/DevToys](https://github.com/DevToys-app/DevToys) - A Swiss Army knife for developers.
 - [JFryy/systemd-lsp](https://github.com/JFryy/systemd-lsp) - language server for systemd unit files - embedded documentation + complete LSP implementation in rust.
 - [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) - A focused launcher for your desktop - native, fast, extensible
+- [NotAShelf/stash](https://github.com/NotAShelf/stash) - Wayland clipboard "manager" with fast persistent history and multi-media support
 - [sioodmy/nixus](https://github.com/sioodmy/nixus) - My NixOS configuration flake that moggs yours in term of eval times
 - [nikstur/userborn](https://github.com/nikstur/userborn) - Declaratively bear (manage) Linux users and groups
 - [librephoenix/nixos-config](https://github.com/librephoenix/nixos-config) - Nix noob trying to build his system
@@ -1004,6 +1004,7 @@
 
 ## others 
 
+- [manic-systems/nib](https://github.com/manic-systems/nib) - The best Nix LSP on the face of earth, type-checked by real patriots
 - [grindinggear/poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export) - Exported data for Path of Exile 2's Passive Skill Tree.
 - [lucannez64/darling-lol](https://github.com/lucannez64/darling-lol) - Experimental Darling runtime patches and tools for testing the macOS League client on Linux
 - [crimera/piko](https://github.com/crimera/piko) - morphe patches for twitter and instagram
@@ -1178,7 +1179,6 @@
 - [NotAShelf/mpvrc](https://github.com/NotAShelf/mpvrc) - Unofficial IPC wrapper & command-line controller for MPV, the video player
 - [Dacraezy1/wayclicker](https://github.com/Dacraezy1/wayclicker) - A lightweight and efficient autoclicker built specifically for Wayland compositors on Linux
 - [rizsotto/Bear](https://github.com/rizsotto/Bear) - Generate compile_commands.json for any C or C++ build
-- [omerxx/dotfiles](https://github.com/omerxx/dotfiles) - My dotfiles synced from localhost and remote machines
 - [theMackabu/ink](https://github.com/theMackabu/ink) - multipurpose markdown viewer
 - [hanyu1774/helixgelion](https://github.com/hanyu1774/helixgelion) - A colorscheme for the Helix code editor using colors from Evangelion
 - [MiniZinc/libminizinc](https://github.com/MiniZinc/libminizinc) - The MiniZinc compiler
@@ -1283,7 +1283,6 @@
 - [hooss-only/dotfiles-minecraft-style](https://github.com/hooss-only/dotfiles-minecraft-style) - Fan-made minecraft style ricing dotfile
 - [lf-/flakey-profile](https://github.com/lf-/flakey-profile) - Declarative profiles with nix flakes
 - [foo-dogsquared/nix-module-wrapper-manager-fds](https://github.com/foo-dogsquared/nix-module-wrapper-manager-fds) - foodogsquared's reimagining of wrapper-manager.
-- [NotAShelf/stash](https://github.com/NotAShelf/stash) - Wayland clipboard "manager" with fast persistent history and multi-media support
 - [nezia1/flocon](https://github.com/nezia1/flocon) - my nixos system configuration (mirrored from my private forgejo instance)
 - [srid/devour-flake](https://github.com/srid/devour-flake) - Devour all outputs in a Nix flake.
 - [ciathefed/fehler](https://github.com/ciathefed/fehler) - A comprehensive error reporting system for Zig
@@ -1376,6 +1375,7 @@
 - [kristoff-it/ziggy](https://github.com/kristoff-it/ziggy) - A data serialization language for expressing clear API messages, config files, etc.
 - [andrewrk/flag2struct](https://github.com/andrewrk/flag2struct) - simple CLI tool for converting zig source code using flags-style declarations to packed structs
 - [mon/0x40-web](https://github.com/mon/0x40-web) - Pretty images and colours
+- [kristoff-it/zine](https://github.com/kristoff-it/zine) - Fast, Scalable, Flexible Static Site Generator (SSG)
 - [joshuathompson/baton](https://github.com/joshuathompson/baton) - CLI to manage Spotify playback
 - [xeome/riscv-kernel](https://github.com/xeome/riscv-kernel) - riscv toy kernel
 - [cayrac/slormancer-api](https://github.com/cayrac/slormancer-api) - A Slormancer api to parse saves
@@ -1686,10 +1686,6 @@
 
 - [jeiel85/markleaf-android](https://github.com/jeiel85/markleaf-android) - A lightweight, local-first Markdown note app for Android.
 
-## static-site-generator 
-
-- [kristoff-it/zine](https://github.com/kristoff-it/zine) - Fast, Scalable, Flexible Static Site Generator (SSG)
-
 ## swift 
 
 - [kanaka/mal](https://github.com/kanaka/mal) - mal - Make a Lisp
@@ -1771,7 +1767,7 @@
 
 ## text-to-speech 
 
-- [CapriChooms/CapriCore](https://github.com/CapriChooms/CapriCore) - Capri — an AI desktop companion for Windows with local/API models, Hugging Face, optional voice, memory and permission-based desktop tools.
+- [CapriChooms/CapriCore](https://github.com/CapriChooms/CapriCore) - Free, open-source AI desktop companion for Windows, macOS and Linux. Chat with Capri or Johnny Silverhand using voice, memory and local or cloud models.
 
 ## tui 
 
@@ -1907,7 +1903,7 @@
 
 ## windows 
 
-- [CapriChooms/CapriCore](https://github.com/CapriChooms/CapriCore) - Capri — an AI desktop companion for Windows with local/API models, Hugging Face, optional voice, memory and permission-based desktop tools.
+- [CapriChooms/CapriCore](https://github.com/CapriChooms/CapriCore) - Free, open-source AI desktop companion for Windows, macOS and Linux. Chat with Capri or Johnny Silverhand using voice, memory and local or cloud models.
 - [anmolkapil/plexo](https://github.com/anmolkapil/plexo) - Speed up downloads by combining multiple network connections in parallel
 - [Dhairya3391/kari](https://github.com/Dhairya3391/kari) - Kari just a tui for getting media from providers and playing it in your media player with nice to have features.
 - [crynta/terax-ai](https://github.com/crynta/terax-ai) - Lightweight (7MB) terminal-first agentic development environment
