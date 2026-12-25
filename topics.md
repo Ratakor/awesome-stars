@@ -31,6 +31,7 @@
 - [claude-code](#claude-code)
 - [cli](#cli)
 - [clojure](#clojure)
+- [cloud](#cloud)
 - [code-review](#code-review)
 - [coding](#coding)
 - [command-line](#command-line)
@@ -202,6 +203,7 @@
 
 ## android 
 
+- [rufin-app/rufin](https://github.com/rufin-app/rufin) - Cross-platform native music player for local/remote libraries and music servers
 - [aabolfazl/adbtop](https://github.com/aabolfazl/adbtop) - Live performance for Android apps, in your terminal and your CI.
 - [jeiel85/markleaf-android](https://github.com/jeiel85/markleaf-android) - A lightweight, local-first Markdown note app for Android.
 - [Iamlooker/Kenko](https://github.com/Iamlooker/Kenko) - A workout journal. Moved to https://codeberg.org/iamlooker/kenko
@@ -344,6 +346,7 @@
 
 ## cli 
 
+- [Squirreljetpack/cyst](https://github.com/Squirreljetpack/cyst) - systemd TUI and CLI
 - [Vanshika-Rana/kiki](https://github.com/Vanshika-Rana/kiki) - 🦀 Kiki, a tiny pixel crab who explains your Rust compiler errors in plain English
 - [puradox/tinhorn](https://github.com/puradox/tinhorn) - A terminal dice roller: shake the dice, watch em' fly, hear it bounce.
 - [abhixdd/ghgrab](https://github.com/abhixdd/ghgrab) - A simple, pretty terminal tool that lets you browse and download files from GitHub, GitLab, Codeberg, Gitea, and Forgejo without leaving your CLI.
@@ -403,6 +406,10 @@
 - [fominok/ideahelix](https://github.com/fominok/ideahelix) - Rudimentary Helix editor emulation for JetBrains' IDEs
 - [dmiller/clojure-clr-next](https://github.com/dmiller/clojure-clr-next) - Next generation of ClojureCLR under development.
 - [kanaka/mal](https://github.com/kanaka/mal) - mal - Make a Lisp
+
+## cloud 
+
+- [kopia/kopia](https://github.com/kopia/kopia) - Cross-platform backup tool for Windows, macOS & Linux with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication. CLI and GUI included.
 
 ## code-review 
 
@@ -1005,6 +1012,8 @@
 
 ## others 
 
+- [manic-systems/nixtopsy](https://github.com/manic-systems/nixtopsy) - Interactively dissect your Nix closures
+- [Gankra/abi-cafe](https://github.com/Gankra/abi-cafe) - Pair your compilers up at The ABI Cafe!
 - [manic-systems/nib](https://github.com/manic-systems/nib) - The best Nix LSP server  on the face of earth, type-checked by real patriots
 - [grindinggear/poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export) - Exported data for Path of Exile 2's Passive Skill Tree.
 - [lucannez64/darling-lol](https://github.com/lucannez64/darling-lol) - Experimental Darling runtime patches and tools for testing the macOS League client on Linux
@@ -1547,6 +1556,9 @@
 
 ## rust 
 
+- [s-arash/ascent](https://github.com/s-arash/ascent) - Logic programming in Rust
+- [rufin-app/rufin](https://github.com/rufin-app/rufin) - Cross-platform native music player for local/remote libraries and music servers
+- [Squirreljetpack/cyst](https://github.com/Squirreljetpack/cyst) - systemd TUI and CLI
 - [Vanshika-Rana/kiki](https://github.com/Vanshika-Rana/kiki) - 🦀 Kiki, a tiny pixel crab who explains your Rust compiler errors in plain English
 - [puradox/tinhorn](https://github.com/puradox/tinhorn) - A terminal dice roller: shake the dice, watch em' fly, hear it bounce.
 - [Antiz96/oniri](https://github.com/Antiz96/oniri) - A tool that automatically maximizes the only window of a niri workspace (with optional tiling layout mode).
@@ -1708,6 +1720,7 @@
 
 ## terminal 
 
+- [Squirreljetpack/cyst](https://github.com/Squirreljetpack/cyst) - systemd TUI and CLI
 - [Vanshika-Rana/kiki](https://github.com/Vanshika-Rana/kiki) - 🦀 Kiki, a tiny pixel crab who explains your Rust compiler errors in plain English
 - [thehuglet/germterm](https://github.com/thehuglet/germterm) - A high-performance terminal graphics library.
 - [lmorg/murex](https://github.com/lmorg/murex) - A smarter shell and scripting environment with advanced features designed for usability, safety and productivity (eg smarter DevOps tooling)
@@ -1775,6 +1788,7 @@
 
 ## tui 
 
+- [Squirreljetpack/cyst](https://github.com/Squirreljetpack/cyst) - systemd TUI and CLI
 - [Vanshika-Rana/kiki](https://github.com/Vanshika-Rana/kiki) - 🦀 Kiki, a tiny pixel crab who explains your Rust compiler errors in plain English
 - [abhixdd/ghgrab](https://github.com/abhixdd/ghgrab) - A simple, pretty terminal tool that lets you browse and download files from GitHub, GitLab, Codeberg, Gitea, and Forgejo without leaving your CLI.
 - [agavra/tuicr](https://github.com/agavra/tuicr) - a code review TUI with vim keybindings
