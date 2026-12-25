@@ -217,6 +217,7 @@
 
 ## Go 
 
+- [kopia/kopia](https://github.com/kopia/kopia) - Cross-platform backup tool for Windows, macOS & Linux with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication. CLI and GUI included.
 - [thedenisnikulin/cycle](https://github.com/thedenisnikulin/cycle) - 
 - [dutchcoders/transfer.sh](https://github.com/dutchcoders/transfer.sh) - Easy and fast file sharing from the command-line.
 - [dundee/gdu](https://github.com/dundee/gdu) - Fast disk usage analyzer with console and web interface written in Go
@@ -610,6 +611,11 @@
 
 ## Rust 
 
+- [manic-systems/nixtopsy](https://github.com/manic-systems/nixtopsy) - Interactively dissect your Nix closures
+- [s-arash/ascent](https://github.com/s-arash/ascent) - Logic programming in Rust
+- [Gankra/abi-cafe](https://github.com/Gankra/abi-cafe) - Pair your compilers up at The ABI Cafe!
+- [rufin-app/rufin](https://github.com/rufin-app/rufin) - Cross-platform native music player for local/remote libraries and music servers
+- [Squirreljetpack/cyst](https://github.com/Squirreljetpack/cyst) - systemd TUI and CLI
 - [manic-systems/nib](https://github.com/manic-systems/nib) - The best Nix LSP server  on the face of earth, type-checked by real patriots
 - [Vanshika-Rana/kiki](https://github.com/Vanshika-Rana/kiki) - 🦀 Kiki, a tiny pixel crab who explains your Rust compiler errors in plain English
 - [aabolfazl/adbtop](https://github.com/aabolfazl/adbtop) - Live performance for Android apps, in your terminal and your CI.
