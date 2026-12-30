@@ -203,6 +203,7 @@
 
 ## android 
 
+- [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird) - Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker)
 - [rufin-app/rufin](https://github.com/rufin-app/rufin) - Cross-platform native music player for local/remote libraries and music servers
 - [aabolfazl/adbtop](https://github.com/aabolfazl/adbtop) - Live performance for Android apps, in your terminal and your CI.
 - [jeiel85/markleaf-android](https://github.com/jeiel85/markleaf-android) - A lightweight, local-first Markdown note app for Android.
@@ -502,6 +503,7 @@
 
 ## discord 
 
+- [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird) - Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker)
 - [Wraient/curd](https://github.com/Wraient/curd) - Watch anime in cli with Anilist, MAL Integration and Discord RPC
 - [victornpb/undiscord](https://github.com/victornpb/undiscord) - Undiscord - Delete all messages in a Discord server / channel or DM (Easy and fast) Bulk delete
 - [AnswerOverflow/AnswerOverflow](https://github.com/AnswerOverflow/AnswerOverflow) - Powering Discord content discovery by making web pages from threads for some of the largest servers, including Valorant, Cloudflare, C#, and Nuxt.
@@ -722,6 +724,7 @@
 
 ## ios 
 
+- [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird) - Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker)
 - [mackron/miniaudio](https://github.com/mackron/miniaudio) - Audio playback and capture library written in C, in a single source file.
 
 ## java 
@@ -809,6 +812,7 @@
 
 ## linux 
 
+- [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird) - Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker)
 - [anmolkapil/plexo](https://github.com/anmolkapil/plexo) - Speed up downloads by combining multiple network connections in parallel
 - [zesis-shell/zesis](https://github.com/zesis-shell/zesis) - zesis - your new home
 - [iluaii/fwm](https://github.com/iluaii/fwm) - A Wayland compositor you don't have to assemble: launcher, screenshots, mixer, visualiser, wallpapers and session restore built in, one TOML config, every setting live over IPC. Each desktop is tiling
@@ -882,6 +886,7 @@
 
 ## macos 
 
+- [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird) - Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker)
 - [anmolkapil/plexo](https://github.com/anmolkapil/plexo) - Speed up downloads by combining multiple network connections in parallel
 - [lmorg/murex](https://github.com/lmorg/murex) - A smarter shell and scripting environment with advanced features designed for usability, safety and productivity (eg smarter DevOps tooling)
 - [Dhairya3391/kari](https://github.com/Dhairya3391/kari) - Kari just a tui for getting media from providers and playing it in your media player with nice to have features.
@@ -1012,6 +1017,8 @@
 
 ## others 
 
+- [Unlucky-Life/ankimon](https://github.com/Unlucky-Life/ankimon) - Ankimon is a Anki Addon to Gamify your learning experience
+- [h0tp-ftw/ankimon](https://github.com/h0tp-ftw/ankimon) - Ankimon  - an Anki Addon to Gamify your learning experience! EXPERIMENTAL branch!
 - [manic-systems/nixtopsy](https://github.com/manic-systems/nixtopsy) - Interactively dissect your Nix closures
 - [Gankra/abi-cafe](https://github.com/Gankra/abi-cafe) - Pair your compilers up at The ABI Cafe!
 - [manic-systems/nib](https://github.com/manic-systems/nib) - The best Nix LSP server  on the face of earth, type-checked by real patriots
@@ -1556,6 +1563,7 @@
 
 ## rust 
 
+- [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird) - Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker)
 - [s-arash/ascent](https://github.com/s-arash/ascent) - Logic programming in Rust
 - [rufin-app/rufin](https://github.com/rufin-app/rufin) - Cross-platform native music player for local/remote libraries and music servers
 - [Squirreljetpack/cyst](https://github.com/Squirreljetpack/cyst) - systemd TUI and CLI
@@ -1921,6 +1929,7 @@
 
 ## windows 
 
+- [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird) - Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker)
 - [CapriChooms/CapriCore](https://github.com/CapriChooms/CapriCore) - Free, open-source AI desktop companion for Windows, macOS and Linux. Chat with Capri or Johnny Silverhand using voice, memory and local or cloud models.
 - [anmolkapil/plexo](https://github.com/anmolkapil/plexo) - Speed up downloads by combining multiple network connections in parallel
 - [Dhairya3391/kari](https://github.com/Dhairya3391/kari) - Kari just a tui for getting media from providers and playing it in your media player with nice to have features.
