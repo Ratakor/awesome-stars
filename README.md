@@ -535,6 +535,8 @@
 
 ## Python 
 
+- [Unlucky-Life/ankimon](https://github.com/Unlucky-Life/ankimon) - Ankimon is a Anki Addon to Gamify your learning experience
+- [h0tp-ftw/ankimon](https://github.com/h0tp-ftw/ankimon) - Ankimon  - an Anki Addon to Gamify your learning experience! EXPERIMENTAL branch!
 - [lucannez64/darling-lol](https://github.com/lucannez64/darling-lol) - Experimental Darling runtime patches and tools for testing the macOS League client on Linux
 - [ciromattia/kcc](https://github.com/ciromattia/kcc) - KCC (a.k.a. Kindle Comic Converter) is a comic and manga converter for ebook readers.
 - [tywr/Nordwand-Mono](https://github.com/tywr/Nordwand-Mono) - A compact monospace neo-grotesque font designed for developers (and adventurers).
@@ -611,6 +613,7 @@
 
 ## Rust 
 
+- [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird) - Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker)
 - [manic-systems/nixtopsy](https://github.com/manic-systems/nixtopsy) - Interactively dissect your Nix closures
 - [s-arash/ascent](https://github.com/s-arash/ascent) - Logic programming in Rust
 - [Gankra/abi-cafe](https://github.com/Gankra/abi-cafe) - Pair your compilers up at The ABI Cafe!
