@@ -1054,7 +1054,7 @@
 - [BenzeneOS/Squatter](https://github.com/BenzeneOS/Squatter) - Pixel Camera gallery redirector
 - [n0-computer/sendme](https://github.com/n0-computer/sendme) - A tool to send files and directories, based on iroh
 - [n0-computer/dumbpipe](https://github.com/n0-computer/dumbpipe) - Unix pipes between devices
-- [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel) - A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.
+- [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel) - Moved to noctalia-dev/pollen. A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animatio
 - [basarsubasi/simplefitnessapp](https://github.com/basarsubasi/simplefitnessapp) - Repository for FOSS fitness tracking app Simple.
 - [notaclementine/nix-dots](https://github.com/notaclementine/nix-dots) - My personal dendritic NixOS dotfiles, feel free to take all u need.
 - [Darkkal44/Bruteon](https://github.com/Darkkal44/Bruteon) - A neo brutalism inspired quickshell setup
@@ -1306,7 +1306,7 @@
 - [ciathefed/sizeify](https://github.com/ciathefed/sizeify) - Format byte sizes into human-readable strings in Zig. Supports SI, IEC, and Windows-style units with no dependencies.
 - [silversquirl/zig-flake](https://github.com/silversquirl/zig-flake) - Simple Nix flake for Zig
 - [diniamo/niqs](https://github.com/diniamo/niqs) - My flake based NixOS configuration
-- [NotAShelf/flint](https://github.com/NotAShelf/flint) - Stupid simple utility for linting your flake inputs
+- [NotAShelf/flint](https://github.com/NotAShelf/flint) - Stupid simple utility for linting your Nix flake inputs.
 - [NotAShelf/nyxexprs](https://github.com/NotAShelf/nyxexprs) - Monorepo for sharing my most commonly used Nix expressions between projects.
 - [fxzzi/NixOhEss](https://github.com/fxzzi/NixOhEss) - [mirror from gitlab] my personal nixos flake
 - [bahamas10/bash-style-guide](https://github.com/bahamas10/bash-style-guide) - A style guide for writing safe, predictable, and portable bash scripts (not sh!)
